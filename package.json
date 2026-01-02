@@ -12,7 +12,7 @@
   },
   "private": true,
   "dependencies": {
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "express-basic-auth": "^1.2.1"
   }
 }
